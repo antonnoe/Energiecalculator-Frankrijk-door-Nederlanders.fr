@@ -1,4 +1,4 @@
 {
   "toelichting": "Vastgelegde sha256 van het prijzenblok in script.js (van 'const PEIL_WAARDEN_STAND' tot 'const APPARATEN_PEIL_ID'). Dit blok is gelijk aan dat in engine/engine.js van energieportaal.",
-  "prijsblok": "d1a9d24bcdf18ca2aa5caf6816619f9a6ea9fae4efb8db8e74ff2479ee65a946"
+  "prijsblok": "ea06da276945d73556d6eafba96ecb2338aa34b55225e0b6568a747948587171"
 }
