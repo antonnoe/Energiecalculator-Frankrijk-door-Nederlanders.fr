@@ -22,11 +22,11 @@ Niet in de repo vastgelegd.
 
 ## Techniek
 
-Statische site, geen package.json, geen build. React 18 en Babel via CDN (unpkg). Tests: node tests/peil.test.mjs (Node 22 in de workflow). Lettertype Inter via Google Fonts.
+Statische site, geen package.json, geen build. React 18 en Babel via CDN (unpkg). Tests: node tests/peil.test.mjs (Node 22 in de workflow). Lettertype Inter zelf gehost in fonts/ (geen verzoek naar Google).
 
 ## Externe diensten en namen van omgevingsvariabelen
 
-Geen omgevingsvariabelen. Externe diensten: unpkg (React, ReactDOM, Babel), Google Fonts, GitHub Actions voor de peilcontrole.
+Geen omgevingsvariabelen. Externe diensten: unpkg (React, ReactDOM, Babel), GitHub Actions voor de peilcontrole.
 
 ## Hoe het live gaat
 
