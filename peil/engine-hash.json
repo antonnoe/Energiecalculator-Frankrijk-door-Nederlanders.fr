@@ -1,4 +1,4 @@
 {
-  "toelichting": "Vastgelegde sha256 van het prijzenblok in script.js (van 'const PEIL_WAARDEN_STAND' tot 'const APPARATEN_PEIL_ID'). Dit blok is gelijk aan dat in engine/engine.js van energieportaal.",
-  "prijsblok": "ea06da276945d73556d6eafba96ecb2338aa34b55225e0b6568a747948587171"
+  "toelichting": "Vastgelegde sha256 van het prijzenblok in script.js (van 'const PEIL_WAARDEN_STAND' tot 'const APPARATEN_PEIL_ID'). Tot 24-10-2026 was dit blok gelijk aan dat in engine/engine.js van energieportaal. Sindsdien is energieportaal verder bijgewerkt; hier is op 17-12-2026 alleen de stookolieprijs gelijkgetrokken.",
+  "prijsblok": "c956f58f9086795a7713e2ae9664a89a1a917cb691ccc01557760dd6bbf8b719"
 }

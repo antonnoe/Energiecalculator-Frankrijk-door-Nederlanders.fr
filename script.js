@@ -18,8 +18,10 @@ const PRIJS_INFO = {
   gas:       { waarde: 1.40, status: 'aanname', peilId: 'p.fr.energie.prijs_gas_prix_repere',
                bron: 'SDES/DGEC, gemiddelde huishoudprijs 2025, ongeveer 0,14 euro per kWh',
                toelichting: 'De omrekening naar euro per m³ (10 kWh per m³) is een aanname van de tool.' },
-  fioul:     { waarde: 1.13, status: 'aanname', peilId: 'p.fr.energie.prijs_fioul',
-               bron: 'SDES/DGEC, gemiddelde huishoudprijs 2025' },
+  // Bron: SDES DiDo, Conjoncture mensuelle de l'énergie, prix ménages pétrole, fioul domestique 2.000 tot 4.999 liter TTC,
+  // maandgemiddelde november 2026: 165,53 euro per 100 liter. In Peil vastgesteld, gecontroleerd op 14-12-2026 (registerversie 1.18.41).
+  fioul:     { waarde: 1.6553, status: 'aanname', peilId: 'p.fr.energie.prijs_fioul',
+               bron: 'SDES, gemiddelde huishoudprijs stookolie (levering 2.000 tot 4.999 liter), november 2026, TTC' },
   pellet:    { waarde: 0.38, status: 'aanname', peilId: 'p.fr.energie.prijs_pellets',
                bron: 'ADEME, prijzen 2025, geleverd los gestort, 83 euro per MWh PCI, omgerekend met 4,6 kWh per kg (DPE-waarde)' },
   wood:      { waarde: 90, status: 'aanname', peilId: 'p.fr.energie.prijs_hout',
@@ -34,7 +36,7 @@ const PRICE_DEFAULTS_USER = { elec: PRIJS_INFO.elec.waarde, gas: PRIJS_INFO.gas.
 const ENERGY_UNITS        = { elec: '€/kWh', gas: '€/m³', fioul: '€/L', pellet: '€/kg', wood: '€/stère', propaan: '€/L', petroleum: '€/L' };
 const KWH_CONVERSION      = { elec: 1, gas: 10, fioul: 10, pellet: 4.6, wood: 1800, propaan: 7.1, petroleum: 10 };
 // Tekst bij de prijzen, in gewone taal.
-const PRIJS_UITLEG = 'Dit zijn standaardprijzen: pas ze aan naar uw factuur. Elektriciteit volgt het officiële gereguleerde tarief (tarif réglementé, CRE, sinds 1 augustus 2026); de overige prijzen zijn gemiddelden uit 2024 of 2025 en dus een aanname. Een abonnement rekent de tool niet mee: dat komt er los bij.';
+const PRIJS_UITLEG = 'Dit zijn standaardprijzen: pas ze aan naar uw factuur. Elektriciteit volgt het officiële gereguleerde tarief (tarif réglementé, CRE, sinds 1 augustus 2026); stookolie is het gemiddelde van november 2026 (SDES) en de overige prijzen zijn gemiddelden uit 2024 of 2025, dus een aanname. Een abonnement rekent de tool niet mee: dat komt er los bij.';
 
 // Apparaatverbruik per jaar: raming, gemiddelde volgens ADEME. Het verbruik van uw eigen apparaten kan afwijken.
 // bron A: ADEME, "Électricité: quels appareils consomment le plus", bijgewerkt 7 mei 2026.
